@@ -1,7 +1,7 @@
 # Requirements Specification
 ## User Story
 1. US 01.01.01
-As an owner, I want to add a book in my books, each denoted with a clear, suitable description (at least title, author, and ISBN).
+As an owner, I want to add a book in my books, each denoted with a clear, suitable description (at least title, author, and ISBN), so that I can have new books to lend.
 ## Use Case
 
 TYPE   |   DESCRIPTION
@@ -20,7 +20,7 @@ Exception 2.| If owner doesn't enter information in all required fields, system 
 
 ## User Story
 2. US 01.02.01
-As an owner, I want the book description by scanning it off the book (at least the ISBN).
+As an owner, I want the book description by scanning it off the book (at least the ISBN) so that I can view the detail of the book and edit it.
 ## Use Case
 
 TYPE   |   DESCRIPTION
@@ -38,7 +38,7 @@ Basic Flow 3.| System displays the book description
 Exception | 
 ## User Story
 3. US 01.03.01
-As an owner or borrower, I want a book to have a status of one of: available, requested, accepted, or borrowed.
+As an owner or borrower, I want a book to have a status of one of: available, requested, accepted, or borrowed so that I can track the current status of the book and see what I can do to this book.
 ## Use Case
 TYPE   |   DESCRIPTION
 -------|--------------
@@ -55,7 +55,7 @@ Basic Flow 3.|
 Exception | 
 ## User Story
 4. US 01.04.01
-As an owner, I want to view a list of all my books, and their descriptions, statuses, and current borrowers.
+As an owner, I want to view a list of all my books, and their descriptions, statuses, and current borrowers so that I know the information of all books I have and can make further changes to all of them.
 ## Use Case
 TYPE   |   DESCRIPTION
 -------|--------------
@@ -71,7 +71,7 @@ Basic Flow 2.| System displays all books he has.
 Exception | 
 ## User Story
 5. US 01.05.01
-As an owner, I want to view a list of all my books, filtered by status.
+As an owner, I want to view a list of all my books, filtered by status so that I can easily distinguish the status of each book and make further changes.
 ## Use Case
 TYPE   |   DESCRIPTION
 -------|--------------
@@ -88,7 +88,7 @@ Basic Flow 3.|
 Exception | If book list is empty, system shows "Empty List" message.
 ## User Story
 6. US 01.06.01
-As an owner, I want to view and edit a book description in my books.
+As an owner, I want to view and edit a book description in my books so that I can change the information of this book.
 ## Use Case
 TYPE   |   DESCRIPTION
 -------|--------------
@@ -109,7 +109,7 @@ Basic Flow 7.| System updates the description of the book.
 Exception | If owner didn't enter information for required terms, system display error message and wait for another try.
 ## User Story
 7. US 01.07.01
-As an owner, I want to delete a book in my books.
+As an owner, I want to delete a book in my books so that I don't need to have this book anymore.
 ## Use Case
 TYPE   |   DESCRIPTION
 -------|--------------
@@ -126,7 +126,7 @@ Basic Flow 3.|
 Exception | 
 ## User Story
 8. US 02.01.01
-As an owner or borrower, I want a profile with a unique username and my contact information.
+As an owner or borrower, I want a profile with a unique username and my contact information so that someone else can find me by search my username and contact me.
 ## Use Case
 TYPE   |   DESCRIPTION
 -------|--------------
@@ -144,7 +144,7 @@ Exception |
 
 ## User Story
 9. US 02.02.01
-As an owner or borrower, I want to edit the contact information in my profile.
+As an owner or borrower, I want to edit the contact information in my profile so that I can provide a new contact information.
 ## Use Case
 TYPE   |   DESCRIPTION
 -------|--------------
@@ -161,7 +161,7 @@ Basic Flow 3.| System updates the user's contact information.
 Exception 2.| If given contact information is non-numeric, display error message.
 ## User Story
 10. US 02.03.01
-As an owner or borrower, I want to retrieve and show the profile of a presented username.
+As an owner or borrower, I want to retrieve and show the profile of a presented username so that I can find the profile of someone I want to know.
 ## Use Case
 TYPE   |   DESCRIPTION
 -------|--------------
@@ -178,7 +178,7 @@ Basic Flow 3.| System displays the profile of the given username.
 Exception 2.| If the username doesn't exist, display "username doesn't exist".
 ## User Story
 11. US 03.01.01
-As a borrower, I want to specify a set of keywords, and search for all books that are not currently accepted or borrowed whose description contains all the keywords.
+As a borrower, I want to specify a set of keywords, and search for all books that are not currently accepted or borrowed whose description contains all the keywords so that I can find the available books that I'm interested in.
 ## Use Case
 TYPE   |   DESCRIPTION
 -------|--------------
@@ -195,7 +195,7 @@ Basic Flow 3.| System lists matching books.
 Exception 2. | If there's no match for the keyword, display "empty result".
 ## User Story
 12. US 03.02.01
-As a borrower, I want search results to show each book not currently accepted or borrowed with its description, owner username, and status.
+As a borrower, I want search results to show each book not currently accepted or borrowed with its description, owner username, and status so that I can check its description to decide whether I want to borrow it and see who is the owner of it.
 ## Use Case
 TYPE   |   DESCRIPTION
 -------|--------------
@@ -206,13 +206,13 @@ Goal   | have the search result to show the books' description, owner usernames 
 Trigger  |
 Precondition   | The borrower provided keyword and searched. The matching books have been displayed.
 Postcondition   | Each book shows its description, owner username, and status.
-Basic Flow 1.| 
-Basic Flow 2.| 
+Basic Flow 1.| Borrower chooses one book.
+Basic Flow 2.| System displays the description and owner username of the book.
 Basic Flow 3.| 
 Exception | 
 ## User Story
 13. US 04.01.01
-As a borrower, I want to request a book that is not currently accepted or borrowed.
+As a borrower, I want to request a book that is not currently accepted or borrowed so that the owner knows I want to borrow this book.
 ## Use Case
 TYPE   |   DESCRIPTION
 -------|--------------
@@ -229,7 +229,7 @@ Basic Flow 3.|
 Exception | 
 ## User Story
 14. US 04.02.01
-As a borrower, I want to view a list of books I have requested, each book with its description, and owner username.
+As a borrower, I want to view a list of books I have requested, each book with its description, and owner username so that I know which books I have requested.
 ## Use Case
 TYPE   |   DESCRIPTION
 -------|--------------
@@ -240,7 +240,7 @@ Goal   | to view a list of books I have requested, each book with its descriptio
 Trigger  | Borrower clicks on "Book Requested" button.
 Precondition   | Borrower has requested books.
 Postcondition   | The list of requested book is displayed. The list may be empty.
-Basic Flow 1.| 
+Basic Flow 1.| System displays a book list or an empty list.
 Basic Flow 2.| 
 Basic Flow 3.| 
 Exception | 
