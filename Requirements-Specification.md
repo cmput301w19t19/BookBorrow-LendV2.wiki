@@ -524,4 +524,78 @@ Basic Flow 2.| system display the location on the map
 Basic Flow 3.| 
 Exception | borrower want to see the location that owner haven't specify. 
 
+## User Story
+31. "Wow"1
+
+As a borrower, I want to rate the book I borrowed and its owner.
+## Use Case
+TYPE   |   DESCRIPTION
+-------|--------------
+ID     |"Wow"1
+Name   |RateOwnerAndBook
+Participating Actors   | Borrower
+Goal   |to rate the book I borrowed and its owner.
+Trigger | Borrower scans the ISBN code of a book and denotes it as available.
+Precondition   |Borrower returns the book.
+Postcondition   |The book and its owner are rated by the borrower.
+Basic Flow 1.   |System prompts borrower to rate the book and its owner after the book is denoted as available by borrower.
+Basic Flow 2.   |Borrower chooses how many stars he wants to give to the book and the owner.
+Basic Flow 3.   |System updates the book and its owner's rating.
+Exception    |
+
+## User Story
+32. "Wow"2
+
+As an owner, I want to rate the borrower that have borrowed my book and returned it.
+## Use Case
+TYPE   |   DESCRIPTION
+-------|--------------
+ID     |"Wow"2
+Name   |RateBorrower
+Participating Actors   |Owner
+Goal   |to rate the borrower that have borrowed my book and returned it.
+Trigger |Owner scans the ISBN code of a book and confirm he has it available.
+Precondition   |Borrower returned the book.
+Postcondition  |The borrower is rated by the owner.
+Basic Flow 1.  |System prompts owner to rate the borrower after owner scans the code and has the book available.
+Basic Flow 2.  |Owner chooses how many stars he wants to give to the borrower.
+Basic Flow 3.  |System updates the borrower's rating.
+Exception   |
+
+## User Story
+33. "Wow"3
+
+As an owner or borrower, I want to see the rating of a book and its owner.
+## Use Case
+TYPE   |   DESCRIPTION
+-------|--------------
+ID     |"Wow"3
+Name   |SeeOwnerRating
+Participating Actors   |Owner, borrower
+Goal   |to see the rating of a book and its owner.
+Trigger | User chooses a book to see its detail.
+Precondition   | 
+Postcondition  | The ratings of the book and its owner are displayed.
+Basic Flow 1.  |
+Basic Flow 2.  |
+Basic Flow 3.  |
+Exception   |
+## User Story
+34. "Wow"4
+
+As an owner, I want to see the rating of a borrower that requested my book.
+## Use Case
+TYPE   |   DESCRIPTION
+-------|--------------
+ID     |"Wow"4
+Name   |SeeBorrowerRating
+Participating Actors   |Owner
+Goal   |to see the rating of a borrower that requested my book.
+Trigger |Owner chooses "request" option to see all requests.
+Precondition   | Borrower sent a request to owner.
+Postcondition  | The rating of each borrower is displayed beside his/her name.
+Basic Flow 1.  | System displays rating of each borrower beside his/her name.
+Basic Flow 2.  |
+Basic Flow 3.  |
+Exception   |
 
