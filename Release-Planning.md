@@ -1,6 +1,6 @@
 # Release Planning
 
-##  Things to remember
+##  Things to remember (version 1.0)
 
 1.Group 1 corresponds to highest value, with group 2 as medium, and group 3 as lowest (for now, subject to change).
 
@@ -12,7 +12,19 @@
 
 5.Ask TA for anything we are not sure. Be ready to make changes.
 
-6.Finish the main parts of UML diagram by Feb.22.
+6.Finish the main parts of UML diagram by Feb.22. In each group discussion, each member deliver his/her latest part for discussion.
+
+7.Finish test case for part 3 by Feb.24. 
+
+8.On Feb.27(Wed), group meeting, deliver works for part 4, discuss with TA in the lab.
+
+9.Finish all group 1 user stories for part 4 by Mar.6(Wed), discuss with TA in the lab.
+
+10.On Mar.13, group meeting, work on things that are not accomplished in part 4, discuss with TA in the lab.
+
+11.On Mar.20, group meeting, work on major features in part 5, discuss with TA in the lab.
+
+12.On Mar.27, group meeting, finish most part for part 5, discuss with TA in the lab.
 
 ##  major user stories that need to be done for project part 4
 
@@ -64,16 +76,18 @@ Group 2:
 ### For book owner:
 Group 3:
 
-1. be notified of a new request. 
-2.set the location using map
-
+1.anything wasn't finished in part4 need to be done here.
+2.be notified of a new request. 
+3.set the location using map
+4.wow feature
 
 ### For borrower:
 Group 3:
 
-1. get message if my request is accepted
-3.see the geo location on map
-
+1.get message if my request is accepted
+2.see the geo location on map
+3.wow feature
+4. anything wasn't finished in part4 need to be done here.
 
 
 
