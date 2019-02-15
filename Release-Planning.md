@@ -1,27 +1,50 @@
 # Release Planning
 
+##  Things to remember
+
+1.Group 1 corresponds to highest value, with group 2 as medium, and group 3 as lowest.
+
+2.Dealing with Group 1 first, then group 2, finally group 3.
+
+3.Always updating changes and new features on wiki in time.
+
+4.Group discussion on Monday, Wednesday and Friday in the reading week(Feb.18-24).
+
+5.Ask TA for anything we are not sure. Be ready to make changes.
+
+6.Finish the main parts of UML diagram by Feb.22.
+
 ##  major user stories that need to be done for project part 4
 
 ### For book owner:
+
+Group 1:
 
 1.add a book in my books with description,title, author, and ISBN / delete book
 
 2.scan ISBN for book detail
 
-3.be able to check  book detail :status, borrowers, description, location, photo of book(attach,delete)
+3.be able to check book detail :status, borrowers, description, location, photo of book(attach,delete)
 
-4. view a list of all my books, filtered by status.
+4.have user profile and be able to edit it
 
-5.be able to edit book description
+5.view a list of all my books, filtered by status.
 
-6. view all the requests on one of my books.
+6.be able to edit book description
 
-7.receive a returned book by scanning the book ISBN code to confirm I have it available.
+Group 2:
 
-8.have user profile and be able to edit it 
+7. view all the requests on one of my books.
+
+8.receive a returned book by scanning the book ISBN code to confirm I have it available.
+
+ 
 
 
 ### For borrower:
+
+Group 1:
+
 1.have user profile and be able to edit it 
 
 2.view detail of a book(status, description, isbn, photo..), if I want to borrow this book, I can sent a request to owner
@@ -30,6 +53,8 @@
 
 4.view a list of books I have requested that are accepted, each book with its description, and owner username.
 
+Group 2:
+
 5.scan ISBN and confirm that I have borrowed a book
 
 6.view the geo location and photograph of a book
@@ -37,11 +62,15 @@
 
 ## major user stories that can be done in part 5:
 ### For book owner:
+Group 3:
+
 1. be notified of a new request. 
 2.set the location using map
 
 
 ### For borrower:
+Group 3:
+
 1. get message if my request is accepted
 3.see the geo location on map
 
