@@ -33,9 +33,9 @@ Trigger  | Owner chooses Scan option.
 Precondition   | The book is denoted with a description which includes the ISBN code.
 Postcondition   | The book description is displayed.
 Basic Flow 1.| Owner chooses a book.
-Basic Flow 2.| Owner chooses scan option using the ISBN barcode.
+Basic Flow 2.| Owner chooses scan option and scan the ISBN barcode.
 Basic Flow 3.| System displays the book description
-Exception | 
+Exception | If the ISBN barcode is not found, system will display error message and wait for another try.
 ## User Story
 3. US 01.03.01
 As an owner or borrower, I want a book to have a status of one of: available, requested, accepted, or borrowed so that I can track the current status of the book and see what I can do to this book.
