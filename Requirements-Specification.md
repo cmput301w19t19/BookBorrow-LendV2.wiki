@@ -412,13 +412,14 @@ TYPE   |   DESCRIPTION
 ID     | US 07.01.01
 Name   | BorrowerHandOver
 Participating Actors| borrower
-Goal   | borrower have over the book
-Trigger  | borrower borrowed a book and want to hand over
-Precondition   | borrower borrowed a book, 
-Postcondition   | borrowed a book return the book and the book become available
-Basic Flow 1.| borrower scanning the book
-Basic Flow 2.| system prompts if borrower want to denote book as available 
-Basic Flow 3.| borrower denote book as available
+Goal   | borrower return the book
+Trigger  | borrower scan the book
+Precondition   | borrower borrowed a book and want to return it. The state of the book is unavailable. 
+Postcondition   | borrower successfully scan a book and hand it to lender
+Basic Flow 1.| borrower goes to the borrower page and click scan
+Basic Flow 2.| system show the page of scan 
+Basic Flow 3.| borrower click the checkbox before return text and scan the book
+Basic Flow 4.| If scan successfully, system goes back to the borrower page and wait for the lender to scan to confirm the return.
 Exception | borrower didn't borrowed a book
 ## User Story
 25. US 07.02.01
@@ -432,12 +433,14 @@ Name   | OwnerAcceptReturn
 Participating Actors| owner 
 Goal   | owner accept returned book
 Trigger  | owner scan the book
-Precondition   | borrower scan the book and lable as available
-Postcondition   | the book become available
-Basic Flow 1.| owner scan the book
-Basic Flow 2.| system prompts to comfirm the book will become available
-Basic Flow 3.| owner comfirm it
+Precondition   | borrower have scanned the book as return 
+Postcondition   | the state of a book become available
+Basic Flow 1.| owner goes to owner page and click scan 
+Basic Flow 2.| system show the page of scan 
+Basic Flow 3.| user click check box before return test and scan the book
+Basic Flow 4.| If the book is scan successfully, system show a massage, mark the book as available return back to owner page.
 Exception | there is no borrower scan and denote a book to available
+Exception | The book is not in am unavailable state
 ## User Story
 26. US 08.01.01
 As an owner, I want to optionally attach a photograph to a book of mine. So that I can add photo to my book.
@@ -474,7 +477,7 @@ Basic Flow 3.| owner of the book click delete
 Basic Flow 4.| system ask to confirm to the delete action
 Basic Flow 4.| owner commit the deletion
 Basic Flow 5.| system delete the photo and go back to the page of book detail
-Exception | 
+Exception | owner want to delete a unexist photon
 ## User Story
 28. US 08.03.01
 As an owner or borrower, I want to view any attached photograph for a book. So that I can view any photo of this book.
@@ -486,12 +489,11 @@ Name   | ViewAttachPhoto
 Participating Actors| owner, borrower
 Goal   | view attach photo
 Trigger  | user click view button
-Precondition   | book has attached photo
+Precondition   | There is a photo on the book detail page
 Postcondition   | owner or borrower view the photo
-Basic Flow 1.| user click a book to view photo
-Basic Flow 2.| system show the photo of that book
-Basic Flow 3.| 
-Exception | 
+Basic Flow 1.| user goes to the book detail page by clicking from other place
+Basic Flow 2.| system show the book detail page and the photo is on the top left coner
+Exception | None
 ## User Story
 29. US 09.01.01
 As an owner, I want to specify a geo location on a map of where to receive a book when I accept a request on the book. So that I can choose a location to handout the book
