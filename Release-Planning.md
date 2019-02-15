@@ -2,7 +2,7 @@
 
 ##  Things to remember
 
-1.Group 1 corresponds to highest value, with group 2 as medium, and group 3 as lowest.
+1.Group 1 corresponds to highest value, with group 2 as medium, and group 3 as lowest (for now, subject to change).
 
 2.Dealing with Group 1 first, then group 2, finally group 3.
 
