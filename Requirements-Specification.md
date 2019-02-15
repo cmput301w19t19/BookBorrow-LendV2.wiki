@@ -499,12 +499,14 @@ ID     | US 09.01.01
 Name   | SpecifyLocation
 Participating Actors| owner
 Goal   | system allow owner to specify a location where to receive a book when he/she accept a request 
-Trigger  | owner clcik specify location button
+Trigger  | owner click location button on the detail page of the book which is about to lend
 Precondition   | borrower send request and owner accept a request
 Postcondition   | location is specified
-Basic Flow 1.| owner clcik specify location
-Basic Flow 2.| system show a map to allow user to choose location
-Basic Flow 3.| user choose a location
+Basic Flow 1.| owner click location
+Basic Flow 2.| system show the map page. 
+Basic Flow 3.| user choose a location by clicking on the map and click save button.
+Basic Flow 4.| system save the location and show it on the map.
+Basic Flow 5.| user click <= to go back to book detail page.
 Exception | user want to specify location before accept the request
 ## User Story
 30. US 09.02.01
