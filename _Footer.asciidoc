@@ -1,6 +1,6 @@
-* ## Terminology: 
+* ## **Terminology**: 
 •	**User:** According to Wikipedia, “A user is a person who utilizes a computer or network service.” In our application, the user refers to anyone who use the application. When they want to borrow or lend book, their status will be users. There are two roles, owner and borrower, could be changed by user’s choice.  URL: https://en.wikipedia.org/wiki/User_(computing)
-* ## Owner: 
+* ## **Owner**: 
 •	**Username**: According to Google, “an identification used by a person with access to a computer, network, or online service.” In application, there are unique username for each user to login, and be able to switches the roles, checking book’s details in it. 
         URL: https://www.google.com/search?rlz=1C1CHZL_enCA716CA717&ei=hBNnXOjhDM--0PEP6oen-A8&q=username&oq=username&gs_l=psy-ab.3..0i67l8j0l2.268892.269904..270109...0.0..0.112.666.7j1......0....1..gws-wiz.......0i71j0i131j0i131i67.Re--bR1Yr5g
       •	**User Profile**: “A user profile is a visual display of personal data associated with a specific user”(by Wikipedia). In our application, after clicking the profile, its able to display the date of personal/ contact information. Its editable for all of it information, included in users’ images.   
