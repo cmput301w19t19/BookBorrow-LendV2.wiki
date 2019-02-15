@@ -128,7 +128,7 @@ As an owner or borrower, I want a profile with a unique username and my contact 
 ## Use Case
 TYPE   |   DESCRIPTION
 -------|--------------
-ID     | Us 01.08.01
+ID     | Us 02.01.01
 Name   | Profile
 Participating Actors| Owner, borrower
 Goal   | As an owner or borrower, I want a profile with a unique username and my contact information.
@@ -146,7 +146,7 @@ As an owner or borrower, I want to edit the contact information in my profile.
 ## Use Case
 TYPE   |   DESCRIPTION
 -------|--------------
-ID     | Us 01.09.01
+ID     | Us 02.02.01
 Name   | EditContactInfo
 Participating Actors| Owner or borrower
 Goal   | to edit the contact information in the user's profile
@@ -163,17 +163,17 @@ As an owner or borrower, I want to retrieve and show the profile of a presented 
 ## Use Case
 TYPE   |   DESCRIPTION
 -------|--------------
-ID     | Us 01.02.01
-Name   | 
-Participating Actors| 
-Goal   | 
-Trigger  |
-Precondition   | 
-Postcondition   | 
-Basic Flow 1.| 
-Basic Flow 2.| 
-Basic Flow 3.| 
-Exception | 
+ID     | Us 02.03.01
+Name   | RetrieveProfile
+Participating Actors| Owner, borrower
+Goal   | to retrieve and show the profile of a presented username.
+Trigger  | User chooses Search button.
+Precondition   | User is in the home page and he has the username he want to search.
+Postcondition   | The profile of the presented username is displayed.
+Basic Flow 1.| System prompts user to enter username in a box.
+Basic Flow 2.| User enters the username and clicks on "Search".
+Basic Flow 3.| System displays the profile of the given username.
+Exception 2.| If the username doesn't exist, display "username doesn't exist".
 ## User Story
 11. US 03.01.01
 As a borrower, I want to specify a set of keywords, and search for all books that are not currently accepted or borrowed whose description contains all the keywords.
