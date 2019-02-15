@@ -448,12 +448,12 @@ ID     | US 08.01.01
 Name   | AttachPhoto
 Participating Actors| owner
 Goal   | attach a photo of the book 
-Trigger  | user click ? enter book detail page
-Precondition   | owner have books, user have photo of this book
-Postcondition   | owner add a photo of the book
-Basic Flow 1.| owner enter view of his/her books
-Basic Flow 2.| owner select one book to add photo
-Basic Flow 3.| owner uplaod the photo and system display this photo 
+Trigger  | user click photo on the book detail edit page 
+Precondition   | owner has book and want to upload a photo of it
+Postcondition  | owner successfully upload a photo of a book
+Basic Flow 1.| owner enter page for editing book detail and click inside the photo frame of the book
+Basic Flow 2.| system show the page of uploading a photo
+Basic Flow 3.| owner click upload and choose one of the picture from his or her album 
 Exception | if user has no photo to attach
 ## User Story
 27. US 08.02.01
