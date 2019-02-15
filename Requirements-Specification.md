@@ -63,10 +63,10 @@ ID     | Us 01.04.01
 Name   | ViewBookList
 Participating Actors| Owner
 Goal   | To view a list of all books the owner has, and their descriptions, statuses, and current borrowers.
-Trigger  | Owner chooses BookList option.
+Trigger  | Owner chooses "My Book List" option.
 Precondition   | The list contains books the owner has, and their descriptions, statuses, and current borrowers. The list may be empty.
 Postcondition   | If the list is not empty, all books the owner has are displayed with their descriptions, statuses and current borrowers. Otherwise an blank page is displayed.
-Basic Flow 1.| The owner chooses BookList option.
+Basic Flow 1.| The owner chooses "My Book List" option.
 Basic Flow 2.| System displays all books he has.
 Exception | 
 ## User Story
@@ -79,11 +79,11 @@ ID     | Us 01.05.01
 Name   | ViewBookListByStatus
 Participating Actors| Owner
 Goal   | To view the book list filtered by the status of books.
-Trigger  | Owner chooses "Filter by Status" option.
+Trigger  | Owner chooses "Filter" option.
 Precondition   | Owner is viewing the book list. Book list is not empty.
 Postcondition   | The book list is filtered by status.
-Basic Flow 1.| Owner chooses "Filter by Status" option.
-Basic Flow 2.| System displays the books in alphabetical order of status.
+Basic Flow 1.| Owner chooses "Filter" option.
+Basic Flow 2.| System displays the list of books in alphabetical order of status.
 Basic Flow 3.| 
 Exception | If book list is empty, system shows "Empty List" message.
 ## User Story
@@ -120,9 +120,10 @@ Goal   | To delete a book in the book list.
 Trigger  | Owner choose Delete option.
 Precondition   | Owner is viewing the description of a book.
 Postcondition    | The book is deleted from the list.
-Basic Flow 1.| Owner clicks on "delete" button.
-Basic Flow 2.| System delete the book from the book list.
-Basic Flow 3.| 
+Basic Flow 1.| Owner clicks a book of MyBookList.
+Basic Flow 2.| System displays the description of the book and several button (including "delete" button).
+Basic Flow 3.| Owner clicks on "delete" button.
+Basic Flow 4.| System delete the book from the book list.
 Exception | 
 ## User Story
 8. US 02.01.01
