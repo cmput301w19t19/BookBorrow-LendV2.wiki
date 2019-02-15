@@ -99,10 +99,10 @@ Precondition   | There is at least one book and is denoted with description.
 Postcondition   | The description of the chosen book is displayed and the owner changes it.
 Basic Flow 1.| Owner clicks on one book in the book list.
 Basic Flow 2.| System displays the description of the book and an edit button.
-Basic Flow 3.| Owner clicks the edit button.
+Basic Flow 3.| Owner clicks on "edit" button.
 Basic Flow 4.| System prompts owner to enter new information for each term.
 Basic Flow 5.| Owner enters new information.
-Basic Flow 6.| Owner clicks Save button.
+Basic Flow 6.| Owner clicks on "Save" button.
 Basic Flow 7.| System updates the description of the book.
 Exception | If owner didn't enter information for required terms, system display error message and wait for another try.
 ## User Story
@@ -118,7 +118,7 @@ Goal   | To delete a book in the book list.
 Trigger  | Owner choose Delete option.
 Precondition   | Owner is viewing the description of a book.
 Postcondition    | The book is deleted from the list.
-Basic Flow 1.| Owner clicks delete button.
+Basic Flow 1.| Owner clicks on "delete" button.
 Basic Flow 2.| System delete the book from the book list.
 Basic Flow 3.| 
 Exception | 
@@ -154,7 +154,7 @@ Trigger  | The user chooses Edit option in his profile page.
 Precondition   | the user is viewing his profile.
 Postcondition   | The user's contact information is changed.
 Basic Flow 1.| System prompts user to enter new contact information.
-Basic Flow 2.| User enters new contact information in numeric format and clicks Save button.
+Basic Flow 2.| User enters new contact information in numeric format and clicks on "Save" button.
 Basic Flow 3.| System updates the user's contact information.
 Exception 2.| If given contact information is non-numeric, display error message.
 ## User Story
@@ -171,7 +171,7 @@ Trigger  | User chooses Search button.
 Precondition   | User is in the home page and he has the username he want to search.
 Postcondition   | The profile of the presented username is displayed.
 Basic Flow 1.| System prompts user to enter username in a search box.
-Basic Flow 2.| User enters the username and clicks "Search".
+Basic Flow 2.| User enters the username and clicks on "Search".
 Basic Flow 3.| System displays the profile of the given username.
 Exception 2.| If the username doesn't exist, display "username doesn't exist".
 ## User Story
@@ -188,7 +188,7 @@ Trigger  | Borrower chooses Search option from the homepage.
 Precondition   | Borrower is at the homepage and has a set of keywords.
 Postcondition   | All books that are not currently accepted or borrowed whose description contains all the keywords are displayed.
 Basic Flow 1.| System prompts Borrower to enter keywords in a search box.
-Basic Flow 2.| Borrower enters the keywords and clicks "Search".
+Basic Flow 2.| Borrower enters the keywords and clicks on "Search".
 Basic Flow 3.| System lists matching books.
 Exception 2. | If there's no match for the keyword, display "empty result".
 ## User Story
@@ -198,12 +198,12 @@ As a borrower, I want search results to show each book not currently accepted or
 TYPE   |   DESCRIPTION
 -------|--------------
 ID     | Us 03.02.01
-Name   | 
-Participating Actors| 
-Goal   | 
+Name   | SearchResult
+Participating Actors| Borrower
+Goal   | have the search result to show the books' description, owner usernames and statuses.
 Trigger  |
-Precondition   | 
-Postcondition   | 
+Precondition   | The borrower provided keyword and searched. The matching books have been displayed.
+Postcondition   | Each book shows its description, owner username, and status.
 Basic Flow 1.| 
 Basic Flow 2.| 
 Basic Flow 3.| 
@@ -214,13 +214,13 @@ As a borrower, I want to request a book that is not currently accepted or borrow
 ## Use Case
 TYPE   |   DESCRIPTION
 -------|--------------
-ID     | Us 01.02.01
-Name   | 
-Participating Actors| 
-Goal   | 
-Trigger  |
-Precondition   | 
-Postcondition   | 
+ID     | Us 04.01.01
+Name   | RequestBook
+Participating Actors| Borrower
+Goal   | to request a book that is not currently accepted or borrowed.
+Trigger  | Borrower chooses Request option on the book detail page.
+Precondition   | Borrower has searched for books and is viewing the detailed description of one book.
+Postcondition   | "Requested" message displayed, and a request message is sent to the owner of the book.
 Basic Flow 1.| 
 Basic Flow 2.| 
 Basic Flow 3.| 
@@ -231,13 +231,13 @@ As a borrower, I want to view a list of books I have requested, each book with i
 ## Use Case
 TYPE   |   DESCRIPTION
 -------|--------------
-ID     | Us 01.02.01
-Name   | 
-Participating Actors| 
-Goal   | 
-Trigger  |
-Precondition   | 
-Postcondition   | 
+ID     | Us 04.02.01
+Name   | ViewRequestedBooks
+Participating Actors| Borrower
+Goal   | to view a list of books I have requested, each book with its description, and owner username.
+Trigger  | Borrower clicks on "Book Requested" button.
+Precondition   | Borrower has requested books.
+Postcondition   | The list of requested book is displayed. The list may be empty.
 Basic Flow 1.| 
 Basic Flow 2.| 
 Basic Flow 3.| 
@@ -516,18 +516,38 @@ Basic Flow 2.|
 Basic Flow 3.| 
 Exception | 
 ## User Story
-31. "Wow" feature
+31. "Wow"1
+As a borrower, I want to rate the book I borrowed and its owner.
 ## Use Case
 TYPE   |   DESCRIPTION
 -------|--------------
-ID     | Us 01.02.01
-Name   | 
-Participating Actors| 
-Goal   | 
-Trigger  |
-Precondition   | 
-Postcondition   | 
-Basic Flow 1.| 
-Basic Flow 2.| 
-Basic Flow 3.| 
+ID     | "Wow"1
+Name   | RateOwnerAndBook
+Participating Actors| Borrower
+Goal   | to rate the book I borrowed and its owner.
+Trigger  | Borrower scans the ISBN code of a book and denotes it as available.
+Precondition   | Borrower returns the book.
+Postcondition   | The book and its owner are rated by the borrower.
+Basic Flow 1.| System prompts borrower to rate the book and its owner after the book is denoted as available by borrower.
+Basic Flow 2.| Borrower chooses how many stars he wants to give to the book and the owner.
+Basic Flow 3.| System updates the book and its owner's rating.
 Exception | 
+## User Story
+32. "Wow"2
+As an owner, I want to rate the book I borrowed and its owner.
+## Use Case
+TYPE   |   DESCRIPTION
+-------|--------------
+ID     | "Wow"1
+Name   | RateOwnerAndBook
+Participating Actors| Borrower
+Goal   | to rate the book I borrowed and its owner.
+Trigger  | Borrower scans the ISBN code of a book and denotes it as available.
+Precondition   | Borrower returns the book.
+Postcondition   | The book and its owner are rated by the borrower.
+Basic Flow 1.| System prompts borrower to rate the book and its owner after the book is denoted as available by borrower.
+Basic Flow 2.| Borrower chooses how many stars he wants to give to the book and the owner.
+Basic Flow 3.| System updates the book and its owner's rating.
+Exception | 
+
+
