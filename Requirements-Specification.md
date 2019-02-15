@@ -464,13 +464,16 @@ TYPE   |   DESCRIPTION
 ID     | US 08.02.01
 Name   | DeletePhoto
 Participating Actors| owner
-Goal   | delete any photo of owner's book 
+Goal   | owner want to delete a uploaded photo of owner's book 
 Trigger  | owner select book's photo to delete
 Precondition   | there are attached photo in owner's book
 Postcondition   | owner delete the attached photo
-Basic Flow 1.| owner select one of the book
-Basic Flow 2.| owner select delete photo option
-Basic Flow 3.| system comfirm photo have been deleted
+Basic Flow 1.| owner enter page for editing book detail and click inside the photo frame of the book
+Basic Flow 2.| system show the page of uploading a photo
+Basic Flow 3.| owner of the book click delete 
+Basic Flow 4.| system ask to confirm to the delete action
+Basic Flow 4.| owner commit the deletion
+Basic Flow 5.| system delete the photo and go back to the page of book detail
 Exception | 
 ## User Story
 28. US 08.03.01
