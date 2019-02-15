@@ -34,7 +34,8 @@ Hand over | owner can hand over book to borrower than the book is lend out, borr
 Receive | Borrower reveive a accepted book by scanning the ISBN code.
 Available | When borrower return book by scanning the code, borrower need to denote the book status to available.
 Geo location| A location in map that both owner and borrower can provide.
-
+Borrow List | A list contain all books information that borrower currently borrowed.
+Book describtion| Information relate to each book, incuding book title, ISBN code, rating, availability and so on. 
 
 
 
