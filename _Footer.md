@@ -1,4 +1,4 @@
-## Terminology: 
+* ## Terminology: 
 •	**User:** According to Wikipedia, “A user is a person who utilizes a computer or network service.” In our application, the user refers to anyone who use the application. When they want to borrow or lend book, their status will be users. There are two roles, owner and borrower, could be changed by user’s choice.  URL: https://en.wikipedia.org/wiki/User_(computing)
 ## Owner: 
 •	**Username**: According to Google, “an identification used by a person with access to a computer, network, or online service.” In application, there are unique username for each user to login, and be able to switches the roles, checking book’s details in it. 
