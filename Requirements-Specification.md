@@ -138,10 +138,11 @@ Goal   | As an owner or borrower, I want a profile with a unique username and my
 Trigger  | 
 Precondition   | The user has provided his/her profile with a unique username and contact information to the system.
 Postcondition   | The user's profile is displayed.
-Basic Flow 1.| 
-Basic Flow 2.| 
-Basic Flow 3.| 
-Exception | 
+Basic Flow 1.| As a new user, click the "sign up" button when enter the username and password.
+Basic Flow 2.| System displays the layout of profile, and prompts user to enter new contact information.
+Basic Flow 3.| Save the changing by "save" button.
+Basic Flow 4.| System displays the profile.
+Exception | If owner didn't enter information for required terms, system display error message and wait for another try.
 
 ## User Story
 9. US 02.02.01
