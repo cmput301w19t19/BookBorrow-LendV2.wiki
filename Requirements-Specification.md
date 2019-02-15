@@ -529,30 +529,49 @@ Exception | borrower want to see the location that owner haven't specify.
 ## User Story
 31. "Wow"1
 
-As a borrower, I want to rate the book I borrowed and its owner.
+As a borrower, I want to rate the book I borrowed.
 ## Use Case
 TYPE   |   DESCRIPTION
 -------|--------------
 ID     |"Wow"1
 Name   |RateOwnerAndBook
 Participating Actors   | Borrower
-Goal   |to rate the book I borrowed and its owner.
+Goal   |to rate the book I borrowed.
 Trigger | Borrower scans the ISBN code of a book and denotes it as available.
 Precondition   |Borrower returns the book.
-Postcondition   |The book and its owner are rated by the borrower.
-Basic Flow 1.   |System prompts borrower to rate the book and its owner after the book is denoted as available by borrower.
-Basic Flow 2.   |Borrower chooses how many stars he wants to give to the book and the owner.
+Postcondition   |The book is rated by the borrower.
+Basic Flow 1.   |System prompts borrower to rate the book after the book is denoted as available by borrower.
+Basic Flow 2.   |Borrower chooses how many stars he wants to give to the book.
 Basic Flow 3.   |System updates the book and its owner's rating.
 Exception    |
 
 ## User Story
 32. "Wow"2
 
-As an owner, I want to rate the borrower that have borrowed my book and returned it.
+As a borrower, I want to rate the owner of the book I borrowed.
 ## Use Case
 TYPE   |   DESCRIPTION
 -------|--------------
 ID     |"Wow"2
+Name   |RateOwnerAndBook
+Participating Actors   | Borrower
+Goal   |to rate the owner of the book I borrowed.
+Trigger | Borrower scans the ISBN code of a book and denotes it as available.
+Precondition   |Borrower returns the book.
+Postcondition   |The book's owner are rated by the borrower.
+Basic Flow 1.   |System prompts borrower to rate the book's owner after the book is denoted as available by borrower.
+Basic Flow 2.   |Borrower chooses how many stars he wants to give to the owner.
+Basic Flow 3.   |System updates the book and its owner's rating.
+Exception    |
+
+## User Story
+33. "Wow"3
+
+As an owner, I want to rate the borrower that have borrowed my book and returned it.
+## Use Case
+TYPE   |   DESCRIPTION
+-------|--------------
+ID     |"Wow"3
 Name   |RateBorrower
 Participating Actors   |Owner
 Goal   |to rate the borrower that have borrowed my book and returned it.
@@ -565,13 +584,13 @@ Basic Flow 3.  |System updates the borrower's rating.
 Exception   |
 
 ## User Story
-33. "Wow"3
+34. "Wow"4
 
 As an owner or borrower, I want to see the rating of a book and its owner.
 ## Use Case
 TYPE   |   DESCRIPTION
 -------|--------------
-ID     |"Wow"3
+ID     |"Wow"4
 Name   |SeeOwnerRating
 Participating Actors   |Owner, borrower
 Goal   |to see the rating of a book and its owner.
@@ -583,13 +602,13 @@ Basic Flow 2.  |
 Basic Flow 3.  |
 Exception   |
 ## User Story
-34. "Wow"4
+35. "Wow"5
 
 As an owner, I want to see the rating of a borrower that requested my book.
 ## Use Case
 TYPE   |   DESCRIPTION
 -------|--------------
-ID     |"Wow"4
+ID     |"Wow"5
 Name   |SeeBorrowerRating
 Participating Actors   |Owner
 Goal   |to see the rating of a borrower that requested my book.
