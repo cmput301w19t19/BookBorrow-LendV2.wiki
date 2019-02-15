@@ -227,9 +227,9 @@ Goal   | to request a book that is not currently accepted or borrowed.
 Trigger  | Borrower chooses Request option on the book detail page.
 Precondition   | Borrower has searched for books and is viewing the detailed description of one book.
 Postcondition   | "Requested" message displayed, and a request message is sent to the owner of the book.
-Basic Flow 1.| 
-Basic Flow 2.| 
-Basic Flow 3.| 
+Basic Flow 1.| Borrowers find the books they want by search books.
+Basic Flow 2.| System displays the description of the book and several button (including "send a request" button).
+Basic Flow 3.| Borrowers click the "send a request" button and system send a request to owner.
 Exception | 
 ## User Story
 14. US 04.02.01
@@ -244,8 +244,8 @@ Goal   | to view a list of books I have requested, each book with its descriptio
 Trigger  | Borrower clicks on "Book Requested" button.
 Precondition   | Borrower has requested books.
 Postcondition   | The list of requested book is displayed. The list may be empty.
-Basic Flow 1.| System displays a book list or an empty list.
-Basic Flow 2.| 
+Basic Flow 1.| Borrower clicks the "Book Request" in Borrower layout.
+Basic Flow 2.| System displays a book list or an empty list.
 Basic Flow 3.| 
 Exception | 
 15. US 04.03.01
@@ -259,10 +259,10 @@ Participating Actors| owner
 Goal   | owner be notified if there is a request
 Trigger  | user login at main page
 Precondition   | borrower sent a request to the user, user login to his/her account
-Postcondition   | user read the request and make a dicision 
-Basic Flow 1.| system prompts user to enter
-Basic Flow 2.| a new request pop out
-Basic Flow 3.| user read it
+Postcondition   | user read the request and make a decision 
+Basic Flow 1.| A toast will be shown when user get into owner page, and there are special sign will be mark at the enter of the request book list.
+Basic Flow 2.| The special sign for the new request will not be disappear until the user deal with the new request. 
+Basic Flow 3.| 
 Exception | 
 
 ## User Story
@@ -278,9 +278,10 @@ Goal   | owner view all the request of one of her/his book
 Trigger  | ?owner click the view request button 
 Precondition   | owner has at least one book, the book has at least one request 
 Postcondition   | owenr viem all the request of one of the book
-Basic Flow 1.| user select one book to view the request
-Basic Flow 2.| user enter the interface to view all request
-Basic Flow 3.| 
+Basic Flow 1.| Owner selects one book from MyBookList to see the detail
+Basic Flow 2.| System displays the description of the book and several button (including "see request" button).
+Basic Flow 3.| Owner clicks the "see request" button.
+Basic Flow 4.| System displays the list of request including the borrowers' username, image, rating, and requested book name.
 Exception | if user select a book that has no request, system show display no request
 ## User Story
 17. US 05.01.01
@@ -295,9 +296,9 @@ Goal   | owner accept one request and others will be declined
 Trigger  | owner select one request and accept it
 Precondition   | owner has books, and there are requests for at least one book
 Postcondition   | the request owner select is accepted and others are declined
-Basic Flow 1.| owner select which book he/she want to view the request 
-Basic Flow 2.| owner enter the view where all the request are displayed
-Basic Flow 3.| owner select one request and accept. and system declined all other requests
+Basic Flow 1.| Owner selects one request from the RequestedList.
+Basic Flow 2.| Owner clicks the "Accept the select request" to accept the request.
+Basic Flow 3.| System will send the accept to the borrower and delete any other request for this book automatically.
 Exception | if owner select a book that has no request system should prompts no request
 ## User Story
 18. US 05.02.01
@@ -312,9 +313,9 @@ Goal   | owner need to decline a request
 Trigger  | owner clcik decline button
 Precondition   | owner has at least one book, the book has requests
 Postcondition   | owner view and decline the request he/she select
-Basic Flow 1.| owner select a book
-Basic Flow 2.| system show the page for this book
-Basic Flow 3.| owner enter the request view and select one to decline
+Basic Flow 1.| Owner selects one request from the RequestedList.
+Basic Flow 2.| Owner clicks the "Decline the select request" to decline the request.
+Basic Flow 3.| System will send the message to the borrower and display the updated RequestedList .
 Exception | if there are no request about a book, system should display "no request"
 ## User Story
 19. US 05.03.01
@@ -329,9 +330,8 @@ Goal   | system notify borrower if the request has been accept
 Trigger  | one of the owner accept this request
 Precondition   | borrower send a request, owner accept this request
 Postcondition   | system notify borrower his/her request has been accepted
-Basic Flow 1.| borrower send request
-Basic Flow 2.| owner see and accept the request
-Basic Flow 3.| system send notification to borrower the request has been accepted
+Basic Flow 1.| A toast will be shown when user get into borrower page, and there are special sign will be mark at the enter of the request book list.
+Basic Flow 2.| The special sign for the accepted request will not be disappear until the user deal with the new request. 
 Exception | 
 ## User Story
 20. US 05.04.01
