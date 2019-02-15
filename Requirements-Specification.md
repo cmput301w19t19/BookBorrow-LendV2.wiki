@@ -170,8 +170,8 @@ Goal   | to retrieve and show the profile of a presented username.
 Trigger  | User chooses Search button.
 Precondition   | User is in the home page and he has the username he want to search.
 Postcondition   | The profile of the presented username is displayed.
-Basic Flow 1.| System prompts user to enter username in a box.
-Basic Flow 2.| User enters the username and clicks on "Search".
+Basic Flow 1.| System prompts user to enter username in a search box.
+Basic Flow 2.| User enters the username and clicks "Search".
 Basic Flow 3.| System displays the profile of the given username.
 Exception 2.| If the username doesn't exist, display "username doesn't exist".
 ## User Story
@@ -180,24 +180,24 @@ As a borrower, I want to specify a set of keywords, and search for all books tha
 ## Use Case
 TYPE   |   DESCRIPTION
 -------|--------------
-ID     | Us 01.02.01
-Name   | 
-Participating Actors| 
-Goal   | 
-Trigger  |
-Precondition   | 
-Postcondition   | 
-Basic Flow 1.| 
-Basic Flow 2.| 
-Basic Flow 3.| 
-Exception | 
+ID     | Us 03.01.01
+Name   | SearchForBookByKeywords
+Participating Actors| Borrower
+Goal   | search for all books that are not currently accepted or borrowed whose description contains all the keywords provided.
+Trigger  | Borrower chooses Search option from the homepage.
+Precondition   | Borrower is at the homepage and has a set of keywords.
+Postcondition   | All books that are not currently accepted or borrowed whose description contains all the keywords are displayed.
+Basic Flow 1.| System prompts Borrower to enter keywords in a search box.
+Basic Flow 2.| Borrower enters the keywords and clicks "Search".
+Basic Flow 3.| System lists matching books.
+Exception 2. | If there's no match for the keyword, display "empty result".
 ## User Story
 12. US 03.02.01
 As a borrower, I want search results to show each book not currently accepted or borrowed with its description, owner username, and status.
 ## Use Case
 TYPE   |   DESCRIPTION
 -------|--------------
-ID     | Us 01.02.01
+ID     | Us 03.02.01
 Name   | 
 Participating Actors| 
 Goal   | 
