@@ -359,18 +359,19 @@ TYPE   |   DESCRIPTION
 ID     | US 06.01.01
 Name   | OwnerHandOverBook
 Participating Actors| owner 
-Goal   | owner hand over the book by scanning the ISBN code and denoting it as borrowed
-Trigger  | owner select hand over book option
-Precondition   | owner has book and the book haven't been borroawed 
-Postcondition   | book hand over and denoted as borrowed
-Basic Flow 1.| owner enter the book details 
-Basic Flow 2.| owner scanning the book and denote it as borrowed
-Basic Flow 3.| 
-Exception | 
+Goal   | owner hand over the book by scanning the ISBN code
+Trigger  | owner scan the book
+Precondition   | owner has book and the book haven't been borrowed 
+Postcondition   | book is scan successfully and is handed over
+Basic Flow 1.| owner go to the owner page and click scan
+Basic Flow 2.| system show the scan page
+Basic Flow 3.| owner clicked the checkbox before lend text and scan the book
+Basic Flow 4.| system goes back to owner page and wait for the scanning from lender
+Exception | the book is not available
 ## User Story
 22. US 06.02.01
 As a borrower, I want to receive an accepted book by scanning the book ISBN code to confirm I have borrowed it.
-So that I can receive a book and comfirm borrow.
+So that I can receive a book and confirm borrow.
 ## Use Case
 TYPE   |   DESCRIPTION
 -------|--------------
@@ -378,12 +379,13 @@ ID     | US 06.02.01
 Name   | ReceiveBook
 Participating Actors| borrower
 Goal   | accept book by scanning the code
-Trigger  | owner scanning the book and comfirm borrower, borrower click scan
-Precondition   | borrower has a accepted book, onwer scan the book and label it as borrowed
+Trigger  | owner scanning the book and confirm borrower, borrower click scan
+Precondition   | borrower has a accepted book, owner scan the book and label it as borrowed
 Postcondition   | borrower borrowed the book
 Basic Flow 1.| borrower scan the book code
-Basic Flow 2.| system prompts borrower to comfirm
-Basic Flow 3.| borrower comfired and successfully borrowed
+Basic Flow 2.| system prompts borrower to confirm
+Basic Flow 3.| borrower confirmed and successfully borrowed
+Basic Flow 4.| system denote the book as unavoidable and go back to scan page
 Exception | if there is no accepted book, system shound not allow borrower to scan and comfirm
 ## User Story
 23. US 06.03.01
@@ -396,12 +398,11 @@ ID     | US 06.03.01
 Name   | ViewBorrowing
 Participating Actors| borrower
 Goal   | borrower view the list of books she/he borrowing
-Trigger  | borrower click ? button
+Trigger  | borrower click my-book-list button 
 Precondition   | borrower have currently borrow books
 Postcondition   | borrower view list of books he/she is borrowing with description and username
-Basic Flow 1.| borrower click to enter this list view
-Basic Flow 2.| system display list of books borrower borrowing
-Basic Flow 3.| 
+Basic Flow 1.| borrower on the borrower page and click to enter my-book-list
+Basic Flow 2.| system goes to page of borrow book list 
 Exception | borrower has no book borrowing
 ## User Story
 24. US 07.01.01
@@ -421,6 +422,7 @@ Basic Flow 2.| system show the page of scan
 Basic Flow 3.| borrower click the checkbox before return text and scan the book
 Basic Flow 4.| If scan successfully, system goes back to the borrower page and wait for the lender to scan to confirm the return.
 Exception | borrower didn't borrowed a book
+Exception | the book is under available state.
 ## User Story
 25. US 07.02.01
 As an owner, I want to receive a returned book by scanning the book ISBN code to confirm I have it available.
