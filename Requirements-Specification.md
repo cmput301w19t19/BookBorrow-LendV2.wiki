@@ -176,7 +176,9 @@ Precondition   | User is in the home page and he has the username he want to sea
 Postcondition   | The profile of the presented username is displayed.
 Basic Flow 1.| System prompts user to enter username in a search box.
 Basic Flow 2.| User enters the username and clicks on "Search".
-Basic Flow 3.| System displays the profile of the given username.
+Basic Flow 3.| System displays the list of search result which has the information of username, image, etc.
+Basic Flow 4.| User click the image or username in the result list.
+Basic Flow 5.| System displays the profile of the given username.
 Exception 2.| If the username doesn't exist, display "username doesn't exist".
 ## User Story
 11. US 03.01.01
