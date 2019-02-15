@@ -568,7 +568,7 @@ Basic Flow 2.|
 Basic Flow 3.| 
 Exception | 
 ## User Story
-33. "Wow"4
+34. "Wow"4
 As an owner, I want to see the rating of a borrower that requested my book.
 ## Use Case
 TYPE   |   DESCRIPTION
