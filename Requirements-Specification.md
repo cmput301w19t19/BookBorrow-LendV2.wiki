@@ -521,7 +521,7 @@ Precondition   | owner specify a location before
 Postcondition   | borrower view the location owner specified
 Basic Flow 1.| borrower click location button on the book detail page
 Basic Flow 2.| system switch from book detail page to google map page, with signs of location of owner, borrower and pick-up location
-Basic Flow 3.| 
+Basic Flow 3.| After finishing checking location, user press <= to go back to book detail page.
 Exception | borrower want to see the location that owner haven't specify. 
 
 ## User Story
