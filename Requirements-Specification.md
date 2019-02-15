@@ -519,8 +519,8 @@ Goal   | borrower view the geo location that owner specified
 Trigger  | borrower click view location button
 Precondition   | owner specify a location before
 Postcondition   | borrower view the location owner specified
-Basic Flow 1.| borrower click view location
-Basic Flow 2.| system display the location on the map
+Basic Flow 1.| borrower click location button on the book detail page
+Basic Flow 2.| system switch from book detail page to google map page, with signs of location of owner, borrower and pick-up location
 Basic Flow 3.| 
 Exception | borrower want to see the location that owner haven't specify. 
 
