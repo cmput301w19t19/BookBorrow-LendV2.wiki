@@ -5,6 +5,24 @@
 As an owner, I want to add a book in my books, each denoted with a clear, suitable description (at least title, author, and ISBN).
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 ## Use Case
 
 TYPE   |   DESCRIPTION
@@ -29,15 +47,15 @@ As an owner, I want the book description by scanning it off the book (at least t
 TYPE   |   DESCRIPTION
 -------|--------------
 ID     | Us 01.02.01
-Name   | ScanToGetDescription
-Participating Actors| Owner
-Goal   | get the book description by scan the ISBN code
-Trigger  | Owner chooses Scan option.
-Precondition   | The book is denoted with a description which includes the ISBN code.
-Postcondition   | The book description is displayed.
-Basic Flow 1.| Owner chooses a book.
-Basic Flow 2.| Owner chooses scan option using the ISBN barcode.
-Basic Flow 3.| System displays the book description
+Name   | 
+Participating Actors| 
+Goal   | 
+Trigger  |
+Precondition   | 
+Postcondition   | 
+Basic Flow 1.| 
+Basic Flow 2.| 
+Basic Flow 3.| 
 Exception | 
 ## User Story
 3. US 01.03.01
@@ -45,14 +63,14 @@ As an owner or borrower, I want a book to have a status of one of: available, re
 ## Use Case
 TYPE   |   DESCRIPTION
 -------|--------------
-ID     | Us 01.03.01
-Name   | BookHasStatus
-Participating Actors| Owner, borrower
-Goal   | To let a book have a status of one of: available, requested, accepted, or borrowed.
-Trigger  | None
-Precondition   | A book is presented and has a status attribute.
-Postcondition   | The book has a status of one of: available, requested, accepted, or borrowed.
-Basic Flow 1.| ??
+ID     | Us 01.02.01
+Name   | 
+Participating Actors| 
+Goal   | 
+Trigger  |
+Precondition   | 
+Postcondition   | 
+Basic Flow 1.| 
 Basic Flow 2.| 
 Basic Flow 3.| 
 Exception | 
@@ -62,15 +80,16 @@ As an owner, I want to view a list of all my books, and their descriptions, stat
 ## Use Case
 TYPE   |   DESCRIPTION
 -------|--------------
-ID     | Us 01.04.01
-Name   | ViewBookList
-Participating Actors| Owner
-Goal   | To view a list of all books the owner has, and their descriptions, statuses, and current borrowers.
-Trigger  | Owner chooses BookList option.
-Precondition   | The list contains books the owner has, and their descriptions, statuses, and current borrowers. The list may be empty.
-Postcondition   | If the list is not empty, all books the owner has are displayed with their descriptions, statuses and current borrowers. Otherwise an blank page is displayed.
-Basic Flow 1.| The owner chooses BookList option.
-Basic Flow 2.| System displays all books he has.
+ID     | Us 01.02.01
+Name   | 
+Participating Actors| 
+Goal   | 
+Trigger  |
+Precondition   | 
+Postcondition   | 
+Basic Flow 1.| 
+Basic Flow 2.| 
+Basic Flow 3.| 
 Exception | 
 ## User Story
 5. US 01.05.01
@@ -78,12 +97,12 @@ As an owner, I want to view a list of all my books, filtered by status.
 ## Use Case
 TYPE   |   DESCRIPTION
 -------|--------------
-ID     | Us 01.05.01
-Name   | ViewBookListByStatus
-Participating Actors| Owner
-Goal   | To view the book list filtered by the status of books.
-Trigger  | Owner chooses "Filter by Status" option.
-Precondition   | Owner is viewing the book list.
+ID     | Us 01.02.01
+Name   | 
+Participating Actors| 
+Goal   | 
+Trigger  |
+Precondition   | 
 Postcondition   | 
 Basic Flow 1.| 
 Basic Flow 2.| 
@@ -248,16 +267,16 @@ As an owner, I want to be notified of a request.
 ## Use Case
 TYPE   |   DESCRIPTION
 -------|--------------
-ID     | Us 01.02.01
-Name   | 
-Participating Actors| 
-Goal   | 
-Trigger  |
-Precondition   | 
-Postcondition   | 
-Basic Flow 1.| 
-Basic Flow 2.| 
-Basic Flow 3.| 
+ID     | Us 04.03.01
+Name   | Notified request
+Participating Actors| owner
+Goal   | owner be notified if there is a request
+Trigger  | 
+Precondition   | borrower sent a request to the user, user login to his/her account
+Postcondition   | user read the request and make a dicision 
+Basic Flow 1.| system prompts user to enter
+Basic Flow 2.| a new request pop out
+Basic Flow 3.| user read it
 Exception | 
 
 ## User Story
@@ -266,7 +285,7 @@ As an owner, I want to view all the requests on one of my books.
 ## Use Case
 TYPE   |   DESCRIPTION
 -------|--------------
-ID     | Us 01.02.01
+ID     | US 04.04.01
 Name   | 
 Participating Actors| 
 Goal   | 
@@ -283,10 +302,10 @@ As an owner, I want to accept a request on one of my books. (Any other requests 
 ## Use Case
 TYPE   |   DESCRIPTION
 -------|--------------
-ID     | Us 01.02.01
-Name   | 
-Participating Actors| 
-Goal   | 
+ID     | US 05.01.01
+Name   | accept request
+Participating Actors| owner
+Goal   | owner be able to view and 
 Trigger  |
 Precondition   | 
 Postcondition   | 
