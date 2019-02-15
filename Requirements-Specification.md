@@ -131,10 +131,10 @@ TYPE   |   DESCRIPTION
 ID     | Us 01.08.01
 Name   | Profile
 Participating Actors| Owner, borrower
-Goal   | 
-Trigger  |
-Precondition   | 
-Postcondition   | 
+Goal   | As an owner or borrower, I want a profile with a unique username and my contact information.
+Trigger  | 
+Precondition   | The user has provided his/her profile with a unique username and contact information to the system.
+Postcondition   | The user's profile is displayed.
 Basic Flow 1.| 
 Basic Flow 2.| 
 Basic Flow 3.| 
@@ -146,17 +146,17 @@ As an owner or borrower, I want to edit the contact information in my profile.
 ## Use Case
 TYPE   |   DESCRIPTION
 -------|--------------
-ID     | Us 01.02.01
-Name   | 
-Participating Actors| 
-Goal   | 
-Trigger  |
-Precondition   | 
-Postcondition   | 
-Basic Flow 1.| 
-Basic Flow 2.| 
-Basic Flow 3.| 
-Exception | 
+ID     | Us 01.09.01
+Name   | EditContactInfo
+Participating Actors| Owner or borrower
+Goal   | to edit the contact information in the user's profile
+Trigger  | The user chooses Edit option in his profile page.
+Precondition   | the user is viewing his profile.
+Postcondition   | The user's contact information is changed.
+Basic Flow 1.| System prompts user to enter new contact information.
+Basic Flow 2.| User enters new contact information in numeric format and clicks Save button.
+Basic Flow 3.| System updates the user's contact information.
+Exception 2.| If given contact information is non-numeric, display error message.
 ## User Story
 10. US 02.03.01
 As an owner or borrower, I want to retrieve and show the profile of a presented username.
