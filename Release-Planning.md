@@ -86,7 +86,7 @@ Group 3:
 1.get message if my request is accepted (US 05.04.01)/ (US 05.03.01)
 2.see the geo location on map (US 09.02.01)
 3.wow feature
-4. anything wasn't finished in part4 need to be done here. (US 06.02.01)/ (US 07.01.01)/
+4.anything wasn't finished in part4 need to be done here. (US 06.02.01)/ (US 07.01.01)
 
 
 
