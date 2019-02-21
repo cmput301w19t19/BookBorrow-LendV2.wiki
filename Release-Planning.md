@@ -75,10 +75,10 @@ Group 2:
 ## major user stories that can be done in part 5:
 **### For book owner:**
 Group 3:
-1.	anything wasn't finished in part4 need to be done here. (US 05.01.01)/ (US 05.02.01)/ (US 08.01.01)/ (US 08.02.01)/ (US 08.03.01)
-2.be notified of a new request. (US 04.03.01)
-3.set the location using map (US 09.01.01)
-4.wow feature
+1. anything wasn't finished in part4 need to be done here. (US 05.01.01)/ (US 05.02.01)/ (US 08.01.01)/ (US 08.02.01)/ (US 08.03.01)
+2. be notified of a new request. (US 04.03.01)
+3. set the location using map (US 09.01.01)
+4. wow feature
 
 **### For borrower:**
 Group 3:
