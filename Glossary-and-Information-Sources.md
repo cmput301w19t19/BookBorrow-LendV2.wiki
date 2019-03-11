@@ -1,5 +1,8 @@
 # Glossary and Information Sources
 
+
+
+
 ## Open Source License
 
 Copyright (c) [2019] [301TEAM19]
