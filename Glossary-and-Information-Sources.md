@@ -1,4 +1,6 @@
 # Glossary and Information Sources
+## reference for reading and writing to firebase teatime database:
+[reference from firebase website](https://firebase.google.com/docs/database/android/read-and-write)
 
 
 
@@ -39,6 +41,5 @@ Available | When borrower return book by scanning the code, borrower need to den
 Geo location| A location in map that both owner and borrower can provide.
 Borrow List | A list contain all books information that borrower currently borrowed.
 Book describtion| Information relate to each book, incuding book title, ISBN code, rating, availability and so on. 
-
 
 
