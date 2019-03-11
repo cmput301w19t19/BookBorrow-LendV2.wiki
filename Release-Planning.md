@@ -1,6 +1,6 @@
 # Release Planning
 
-## Things to remember (version 1.0)
+## Things to remember (version 2.0)
 
 1.Always updating changes and new features on wiki in time.
 
@@ -16,11 +16,11 @@
 
 
 ## major user stories that can be done in part 5:
-1. scan ISBN to get detail/ (owner)handover a book/ (borrower)receive an accepted book/(borrower)handover a book/(owner) receive a returned book:  10
+1.scan ISBN to get detail/ (owner)handover a book/ (borrower)receive an accepted book/(borrower)handover a book/(owner) receive a returned book:  10
 
-2. (owner)be notified of a new request/(borrower)be notified of an accepted request: 7
+2.(owner)be notified of a new request/(borrower)be notified of an accepted request: 7
 
-3. (owner) set the location using map : 5
+3.(owner) set the location using map : 5
 
 4.(borrower)see the geo location on map : 3
 
