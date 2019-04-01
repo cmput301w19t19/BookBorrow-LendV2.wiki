@@ -10,5 +10,7 @@
 
 * Google Developers , "Maps SDK for Android",[https://developers.google.com/maps/documentation/android-sdk/start](https://developers.google.com/maps/documentation/android-sdk/start),Google, December 19, 2018.
 
+* Lars Vogel , "Android user interface testing with Robotium",[https://www.vogella.com/tutorials/Robotium/article.html](https://www.vogella.com/tutorials/Robotium/article.html),(c) 2011, 2016 vogella GmbH Version 1.8, 01.09.2016
+
 
 
